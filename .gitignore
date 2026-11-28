@@ -1,2 +1,5 @@
 .agents/
 .kiro/
+
+__pycache__/
+*.pyc
